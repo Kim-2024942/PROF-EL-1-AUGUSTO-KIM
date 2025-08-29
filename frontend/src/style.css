@@ -1,0 +1,148 @@
+:root {
+  font-family: "Inter", system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: #f5f5f5;
+  background-color: #1e1e2f;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 2rem;
+  background: linear-gradient(135deg, #1e1e2f, #2c2c44);
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  color: #ddd;
+  margin-top: 2rem;
+  margin-bottom: 0.8rem;
+}
+
+#app {
+  max-width: 600px;
+  width: 100%;
+  background: #2b2b3c;
+  border-radius: 16px;
+  padding: 2rem;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+/* Form Styling */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+input {
+  padding: 0.8rem 1rem;
+  border: 1px solid #444;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #1e1e2f;
+  color: #f5f5f5;
+  transition: border 0.3s, background 0.3s;
+}
+
+input:focus {
+  outline: none;
+  border-color: #646cff;
+  background: #26263a;
+}
+
+/* Button Styling */
+button {
+  border-radius: 8px;
+  padding: 0.8rem 1.2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: inherit;
+  background: linear-gradient(135deg, #646cff, #5a5af0);
+  color: white;
+  cursor: pointer;
+  border: none;
+  transition: transform 0.2s, box-shadow 0.3s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(100, 108, 255, 0.4);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* Users List */
+#usersList {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+  text-align: left;
+}
+
+#usersList li {
+  background: #3a3a4d;
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  margin-bottom: 0.6rem;
+  color: #fff;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+
+#usersList li:hover {
+  background: #46465c;
+}
+
+/* Light Mode */
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #f4f4f9;
+  }
+  body {
+    background: linear-gradient(135deg, #f4f4f9, #e6e6f0);
+  }
+  #app {
+    background: #fff;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  }
+  input {
+    background: #fff;
+    color: #333;
+    border: 1px solid #ccc;
+  }
+  #usersList li {
+    background: #f9f9f9;
+    color: #333;
+  }
+}
